@@ -1,6 +1,6 @@
 # Medieval Dynasty – Local Co-op & Split-Screen Mod
 
-**[Download for Windows · Alpha 0.1.12](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.12/CC_NL-Medieval-Dynasty-Setup.exe)** · [English quick start](#english) · [Deutsche Anleitung](#deutsch) · [Release & SHA-256](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.12)
+**[Download for Windows · Alpha 0.1.13](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.13/CC_NL-Medieval-Dynasty-Setup.exe)** · [English quick start](#english) · [Deutsche Anleitung](#deutsch) · [Release & SHA-256](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.13)
 
 **Couch co-op on one PC.** With CC_NL, two players share one Oxbow world in a single running instance of Medieval Dynasty. Connect two controllers and play in horizontal split-screen, each with your own character, camera and inventory.
 
@@ -13,7 +13,7 @@
 >
 > Dies ist eine inoffizielle Alpha. Beginnt mit einem **neuen Oxbow-Spielstand** und behaltet separate Sicherungen. Spielupdates können die Mod vorübergehend unbenutzbar machen.
 
-![CC_NL 0.1.12 with the language menu in the top right and two connected controllers](launcher.png)
+![CC_NL 0.1.13 with the language menu in the top right and two connected controllers](launcher.png)
 
 <a id="deutsch"></a>
 ## Deutsche Anleitung
@@ -22,9 +22,9 @@
 
 **Sprache wählen.** Launcher, Installation und Deinstallation starten bei deutscher Windows-Anzeigesprache auf Deutsch, sonst auf Englisch. Über die Weltkugel oben rechts im Launcher könnt ihr zwischen **Systemsprache**, **Deutsch** und **English** wechseln. Eure Wahl wirkt sofort und bleibt für diese Installation gespeichert. Die Spielsprache bleibt erhalten.
 
-**Neu in 0.1.12**
+**Neu in 0.1.13**
 
-Abgerissene Baustellen, Felder und Plantagen verschwinden jetzt auch aus der offenen Liste des Mitspielers. Habt ihr dort etwas anderes ausgewählt, bleibt es markiert. Während ihr einen Namen eingebt, wartet die Aktualisierung bis zum Schließen des Dialogs.
+Öffnet **Updates → Patchlog** oder klickt unten links auf die Versionsnummer. Wählt links eine Version aus, um die Änderungen zu lesen. Das Häkchen zeigt eure installierte Version. Der Patchlog enthält alle öffentlichen Alphas ab 0.1.7 und funktioniert offline. Beim Sprachwechsel bleibt eure Auswahl erhalten. Mit **Esc** geht es zurück zu den Updates.
 
 ### Was ihr braucht
 
@@ -35,7 +35,7 @@ Abgerissene Baustellen, Felder und Plantagen verschwinden jetzt auch aus der off
 
 ### Vom Download bis zur ersten gemeinsamen Partie
 
-1. Beendet Medieval Dynasty. Vergleicht den SHA-256-Wert der **CC_NL-Medieval-Dynasty-Setup.exe** vor dem Öffnen mit der [Release-Seite](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.12). Die EXE hat keine Windows-Herausgebersignatur. Nur bei übereinstimmenden Werten das Setup starten und den Launcher für euer Windows-Konto installieren.
+1. Beendet Medieval Dynasty. Vergleicht den SHA-256-Wert der **CC_NL-Medieval-Dynasty-Setup.exe** vor dem Öffnen mit der [Release-Seite](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.13). Die EXE hat keine Windows-Herausgebersignatur. Nur bei übereinstimmenden Werten das Setup starten und den Launcher für euer Windows-Konto installieren.
 2. Öffnet **CC_NL - Medieval Dynasty** im Startmenü. Kontrolliert unter **Einstellungen** den Steam-Spielordner und lasst die Grafik auf **Spielstandard**.
 3. Klickt unter **Spielen** einmal auf **UE4SS laden**. Der Launcher lädt rund 40 MB direkt vom [UE4SS-Projekt](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental) und prüft das Archiv. Alternativ könnt ihr das [passende ZIP](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-1185-gdff435dd.zip) unverändert über **Einstellungen → ZIP wählen** einlesen.
 4. Wählt **Koop starten** und lasst den Launcher offen. Startet im Spiel **Neues Spiel → Der Oxbow → Koop** als Host. Schließt die Charaktererstellung des Hosts ab und wartet, bis der Host in der Welt steht.
@@ -90,14 +90,14 @@ Bei anderen Profilnamen ändert sich der letzte Teil entsprechend. Bewahrt mehre
 
 **Already using a public alpha?** Keep your existing installation. Choose **Updates → Check for updates → Install update → Restart launcher**. If the launcher is in German, use **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**.
 
-**New in 0.1.12**
+**New in 0.1.13**
 
-When your partner removes a building site, field or orchard, it disappears from your open management list. If you have a different item selected, it stays selected. If you're entering a name, the list waits until you close the dialog.
+Open **Updates → Patch notes** or click the version number in the lower left. Select a release on the left to read what changed. A check mark identifies your installed version. All public releases since 0.1.7 are available offline. Switching languages keeps your selection. Press **Esc** to return to Updates.
 
 **First installation**
 
 1. You need Windows 10 or 11 x64, the Steam version of Medieval Dynasty **2.7.0.5** (build **26431490**) and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Setup can open the Microsoft download for you. Close the game.
-2. Download just the [Windows installer](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.12/CC_NL-Medieval-Dynasty-Setup.exe). Compare its SHA-256 with the [release page](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.12) before running it. Stop if the values differ. Setup and the launcher have no Windows publisher signature. The separate update manifest is signed.
+2. Download just the [Windows installer](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.13/CC_NL-Medieval-Dynasty-Setup.exe). Compare its SHA-256 with the [release page](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.13) before running it. Stop if the values differ. Setup and the launcher have no Windows publisher signature. The separate update manifest is signed.
 3. Open **CC_NL - Medieval Dynasty** from the Start menu. Check the Steam game folder under **Settings** and keep **Game default** for graphics. Under **Controls**, hold a button on each XInput controller to check its slot.
 4. Go to **Play → Download UE4SS**. The launcher fetches the required archive (about 40 MB) from [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental) and verifies it. You can also import the [matching ZIP](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-1185-gdff435dd.zip) via **Settings → Choose ZIP**. Public downloads work without a GitHub account.
 5. Click **Start co-op**. Leave the launcher open. Host a new **Oxbow** co-op world, finish character creation and enter the world. Open the host’s pause menu with **Start** or **Esc**, then choose **Lokaler Koop** to create the guest on the bottom screen. This in-game button still has its German label.
