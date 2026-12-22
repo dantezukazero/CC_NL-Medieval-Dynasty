@@ -1,14 +1,19 @@
-# CC_NL · Medieval Dynasty
+# Medieval Dynasty – Local Co-op & Split-Screen Mod
 
-**Zwei Spieler an einem PC.** Erkundet gemeinsam den Oxbow im horizontalen Splitscreen. Oben spielt der Host, unten der lokale Gast. Beide haben einen eigenen Charakter, eine eigene Kamera und ein eigenes Inventar. Das Spiel läuft einmal.
+**[Download for Windows · Alpha 0.1.7](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.7/CC_NL-Medieval-Dynasty-Setup.exe)** · [English quick start](#english) · [Deutsche Anleitung](#deutsch) · [Release & SHA-256](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.7)
 
-**[Alpha 0.1.7 für Windows herunterladen](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.7/CC_NL-Medieval-Dynasty-Setup.exe)** · [Prüfsummen und Änderungen](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.7) · [English quick start](#english)
+**Couch co-op on one PC.** With CC_NL, two players share one Oxbow world in a single running instance of Medieval Dynasty. Connect two controllers and play in horizontal split-screen, each with your own character, camera and inventory.
+
+**Lokaler Koop an einem PC.** Mit CC_NL spielt ihr zu zweit im horizontalen Splitscreen. Der Host spielt oben, der Gast unten. Beide haben einen eigenen Charakter, eine eigene Kamera und ein eigenes Inventar in derselben Oxbow-Welt.
+
+**Windows x64 · Steam 2.7.0.5 · Build 26431490 · Oxbow**
 
 > [!IMPORTANT]
 > Dies ist eine inoffizielle Alpha. Beginnt mit einem **neuen Oxbow-Spielstand** und behaltet separate Sicherungen. Spielupdates können die Mod vorübergehend unbenutzbar machen.
 
 ![Startseite des Launchers mit Profil und zwei verbundenen Controllern](launcher.png)
 
+<a id="deutsch"></a>
 ## Was ihr braucht
 
 - Windows 10 oder 11 auf einem x64-PC und die installierte **Steam-Version 2.7.0.5** von Medieval Dynasty, Build **26431490**. Der Launcher prüft die Spiel-EXE vor dem Start.
@@ -68,7 +73,7 @@ Bei anderen Profilnamen ändert sich der letzte Teil entsprechend. Bewahrt mehre
 <a id="english"></a>
 ## English quick start
 
-This unofficial alpha adds two-player horizontal split-screen to **Oxbow** in one running copy of Medieval Dynasty. The launcher is in German. Use a fresh world and keep separate backups.
+This unofficial alpha supports two local players in **Oxbow**. The launcher is in German. Use a fresh co-op save and keep separate backups. The Valley, additional online players and other game builds are unsupported.
 
 1. Install the Steam game **2.7.0.5** (build **26431490**) on Windows x64, the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and the [Windows installer](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.7/CC_NL-Medieval-Dynasty-Setup.exe). Check the release hashes. The setup and launcher do not have a Windows publisher signature.
 2. Open **CC_NL - Medieval Dynasty** in the Start menu. Check both XInput controllers under **Steuerung**. The host uses slot 0 on top, the guest slot 1 below. Select **UE4SS laden** once, then **Koop starten**. Keep the launcher open.
