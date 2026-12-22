@@ -1,6 +1,6 @@
 # Medieval Dynasty – Local Co-op & Split-Screen Mod
 
-**[Download for Windows · Alpha 0.1.8](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.8/CC_NL-Medieval-Dynasty-Setup.exe)** · [English quick start](#english) · [Deutsche Anleitung](#deutsch) · [Release & SHA-256](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.8)
+**[Download for Windows · Alpha 0.1.9](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.9/CC_NL-Medieval-Dynasty-Setup.exe)** · [English quick start](#english) · [Deutsche Anleitung](#deutsch) · [Release & SHA-256](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.9)
 
 **Couch co-op on one PC.** With CC_NL, two players share one Oxbow world in a single running instance of Medieval Dynasty. Connect two controllers and play in horizontal split-screen, each with your own character, camera and inventory.
 
@@ -13,14 +13,18 @@
 >
 > Dies ist eine inoffizielle Alpha. Beginnt mit einem **neuen Oxbow-Spielstand** und behaltet separate Sicherungen. Spielupdates können die Mod vorübergehend unbenutzbar machen.
 
-![CC_NL 0.1.8 with the language menu in the top right and two connected controllers](launcher.png)
+![CC_NL 0.1.9 with the language menu in the top right and two connected controllers](launcher.png)
 
 <a id="deutsch"></a>
 ## Deutsche Anleitung
 
-**Schon mit 0.1.7 unterwegs?** Öffnet **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**. Eure vorhandene Installation bleibt erhalten.
+**Ihr habt schon 0.1.8 oder 0.1.7?** Öffnet **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**. Eure vorhandene Installation bleibt erhalten.
 
 **Sprache wählen.** Launcher, Installation und Deinstallation starten bei deutscher Windows-Anzeigesprache auf Deutsch, sonst auf Englisch. Über die Weltkugel oben rechts im Launcher könnt ihr zwischen **Systemsprache**, **Deutsch** und **English** wechseln. Eure Wahl wirkt sofort und bleibt für diese Installation gespeichert. Die Spielsprache bleibt erhalten.
+
+**Neu in 0.1.9**
+
+Wenn einer von euch eine Baustelle platziert oder ein Feld anlegt, aktualisiert sich die offene Liste des anderen. Markiert ihr zum Beispiel einen Holzschuppen, bleibt er ausgewählt, auch wenn darüber ein neues Haus erscheint. In einem Detail- oder Namensdialog wartet die Liste, bis ihr ihn schließt. Ihr könnt die Verwaltung abwechselnd bearbeiten. Wechselt zur Karte oder schließt das Buch, um die Verwaltung freizugeben.
 
 ### Was ihr braucht
 
@@ -31,7 +35,7 @@
 
 ### Vom Download bis zur ersten gemeinsamen Partie
 
-1. Beendet Medieval Dynasty. Öffnet **CC_NL-Medieval-Dynasty-Setup.exe** und installiert den Launcher für euer Windows-Konto. Die EXE hat keine Windows-Herausgebersignatur. Vergleicht den SHA-256-Wert mit der Release-Seite. Bei abweichendem Wert brecht die Installation ab.
+1. Beendet Medieval Dynasty. Vergleicht den SHA-256-Wert der **CC_NL-Medieval-Dynasty-Setup.exe** vor dem Öffnen mit der [Release-Seite](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.9). Die EXE hat keine Windows-Herausgebersignatur. Nur bei übereinstimmenden Werten das Setup starten und den Launcher für euer Windows-Konto installieren.
 2. Öffnet **CC_NL - Medieval Dynasty** im Startmenü. Kontrolliert unter **Einstellungen** den Steam-Spielordner und lasst die Grafik auf **Spielstandard**.
 3. Klickt unter **Spielen** einmal auf **UE4SS laden**. Der Launcher lädt rund 40 MB direkt vom [UE4SS-Projekt](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental) und prüft das Archiv. Alternativ könnt ihr das [passende ZIP](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-1185-gdff435dd.zip) unverändert über **Einstellungen → ZIP wählen** einlesen.
 4. Wählt **Koop starten** und lasst den Launcher offen. Startet im Spiel **Neues Spiel → Der Oxbow → Koop** als Host. Schließt die Charaktererstellung des Hosts ab und wartet, bis der Host in der Welt steht.
@@ -69,6 +73,7 @@ Bei anderen Profilnamen ändert sich der letzte Teil entsprechend. Bewahrt mehre
 ### Bekannte Grenzen der Alpha
 
 - Getestet für zwei lokale Spieler im **Oxbow**, horizontal geteilt. Weitere Online-Mitspieler, das Tal, andere Spielversionen und Kombinationen mit anderen Mods sind nicht freigegeben.
+- Ob sich die offene Liste beim Abreißen oder Versetzen, bei Plantagen oder Tierverkäufen zuverlässig aktualisiert, ist noch offen. Prüft in solchen Fällen die Liste nach einem Reiterwechsel erneut.
 - Für Sammelziele kann ein vollständiger Stapel bei einem Spieler nötig sein. Zwei Teilstapel werden nicht automatisch addiert. Der Gast muss seine Questmarkierung nach dem Beitritt eventuell erneut auswählen. Wer eine Belohnung erhält, hängt von der Aufgabe ab.
 - Die Zuordnung von Nachtsicht, Gift und Alkohol wurde mit gezielten Effektproben geprüft. Vollständige Spielverläufe mit allen Tränken und Kombinationen stehen noch aus. Auch Fernschaden, weitere Jahreszeiten und einzelne Menüs brauchen mehr Spielzeit.
 - Bei unsichtbarer Bildschirmtastatur mit **B** abbrechen und das Feld erneut öffnen. Die Suchfarben können im dichten Wald Leistung kosten. Beide Funktionen sind in den Einstellungen abschaltbar.
@@ -81,12 +86,16 @@ Bei anderen Profilnamen ändert sich der letzte Teil entsprechend. Bewahrt mehre
 <a id="english"></a>
 ## English quick start
 
-**Already have 0.1.7?** Keep your existing installation. In the German launcher, open **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**. After the restart, click the globe in the top right and choose **English** if needed.
+**Updating from 0.1.8 or 0.1.7?** Keep your existing installation. Choose **Updates → Check for updates → Install update → Restart launcher**. If the launcher is in German, use **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**.
+
+**New in 0.1.9**
+
+When one player places a building site or creates a field, the other player's open list updates. A selected woodshed stays selected even if a new house appears above it. If you have a details panel or a name dialog open, the list waits for you to close it. One player manages the village at a time. Switch away from Management or close the book to pass control.
 
 **First installation**
 
 1. You need Windows 10 or 11 x64, the Steam version of Medieval Dynasty **2.7.0.5** (build **26431490**) and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Setup can open the Microsoft download for you. Close the game.
-2. Download just the [Windows installer](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.8/CC_NL-Medieval-Dynasty-Setup.exe). Compare its SHA-256 with the [release page](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.8) before running it. Stop if the values differ. Setup and the launcher have no Windows publisher signature. The separate update manifest is signed.
+2. Download just the [Windows installer](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.9/CC_NL-Medieval-Dynasty-Setup.exe). Compare its SHA-256 with the [release page](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.9) before running it. Stop if the values differ. Setup and the launcher have no Windows publisher signature. The separate update manifest is signed.
 3. Open **CC_NL - Medieval Dynasty** from the Start menu. Check the Steam game folder under **Settings** and keep **Game default** for graphics. Under **Controls**, hold a button on each XInput controller to check its slot.
 4. Go to **Play → Download UE4SS**. The launcher fetches the required archive (about 40 MB) from [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental) and verifies it. You can also import the [matching ZIP](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-1185-gdff435dd.zip) via **Settings → Choose ZIP**. Public downloads work without a GitHub account.
 5. Click **Start co-op**. Leave the launcher open. Host a new **Oxbow** co-op world, finish character creation and enter the world. Open the host’s pause menu with **Start** or **Esc**, then choose **Lokaler Koop** to create the guest on the bottom screen. This in-game button still has its German label.
@@ -123,6 +132,7 @@ The default profile for a setup installation is below. Other profile names chang
 ### Known limitations
 
 - This alpha supports two local players in horizontal split screen in **Oxbow**. The Valley, additional online players, other builds and combinations with other mods are unsupported. If the game updates, wait for a compatible build.
+- Demolition, relocation, orchards and animal sales still need testing with the other player's list open. Switch tabs and return to check the list again.
 - Some collection quests may require a full stack on one character. Separate stacks are not automatically combined. The guest may need to select a quest marker again after joining. Rewards depend on the quest.
 - Long quest lists may overlap the bottom button hints. If the on-screen keyboard stays hidden, cancel with **B** and reopen the field. Separate inspector highlights can affect performance in dense forests. You can turn off both features in **Settings**.
 - Night vision, poison and alcohol were checked in targeted tests. More playtime is needed for overlapping effects, ranged damage, seasonal changes and some menus. A past crash on rejoining did not recur in follow-up tests. Its exact cause remains unclear.
