@@ -1,6 +1,6 @@
 # Medieval Dynasty – Local Co-op & Split-Screen Mod
 
-**[Download for Windows · Alpha 0.1.10](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.10/CC_NL-Medieval-Dynasty-Setup.exe)** · [English quick start](#english) · [Deutsche Anleitung](#deutsch) · [Release & SHA-256](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.10)
+**[Download for Windows · Alpha 0.1.11](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.11/CC_NL-Medieval-Dynasty-Setup.exe)** · [English quick start](#english) · [Deutsche Anleitung](#deutsch) · [Release & SHA-256](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.11)
 
 **Couch co-op on one PC.** With CC_NL, two players share one Oxbow world in a single running instance of Medieval Dynasty. Connect two controllers and play in horizontal split-screen, each with your own character, camera and inventory.
 
@@ -13,18 +13,18 @@
 >
 > Dies ist eine inoffizielle Alpha. Beginnt mit einem **neuen Oxbow-Spielstand** und behaltet separate Sicherungen. Spielupdates können die Mod vorübergehend unbenutzbar machen.
 
-![CC_NL 0.1.10 with the language menu in the top right and two connected controllers](launcher.png)
+![CC_NL 0.1.11 with the language menu in the top right and two connected controllers](launcher.png)
 
 <a id="deutsch"></a>
 ## Deutsche Anleitung
 
-**Ihr habt schon 0.1.9, 0.1.8 oder 0.1.7?** Öffnet **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**. Eure vorhandene Installation bleibt erhalten.
+**Ihr nutzt schon eine öffentliche Alpha?** Öffnet **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**. Eure vorhandene Installation bleibt erhalten.
 
 **Sprache wählen.** Launcher, Installation und Deinstallation starten bei deutscher Windows-Anzeigesprache auf Deutsch, sonst auf Englisch. Über die Weltkugel oben rechts im Launcher könnt ihr zwischen **Systemsprache**, **Deutsch** und **English** wechseln. Eure Wahl wirkt sofort und bleibt für diese Installation gespeichert. Die Spielsprache bleibt erhalten.
 
-**Neu in 0.1.10**
+**Neu in 0.1.11**
 
-Nach einem Treffer sieht jetzt auch der Gast den Namen und den Lebensbalken des Gegenübers. Beide Anzeigen funktionieren unabhängig. **Friendly Fire** ist standardmäßig an. Der Schalter ist aus der Pause in den Launcher umgezogen. Wenn ihr den Schaden für euer Profil schon ausgeschaltet hattet, bleibt er aus.
+Lange Aufgabenlisten stehen neben den Tastenhinweisen. Kurze Listen bleiben an ihrem Platz. Ihr müsst dafür nichts einstellen. Bei der Oxbow-Einstiegsquest könnt ihr beide dieselbe Aufgabe verfolgen und trotzdem den eigenen Bestand sehen.
 
 ### Was ihr braucht
 
@@ -35,7 +35,7 @@ Nach einem Treffer sieht jetzt auch der Gast den Namen und den Lebensbalken des 
 
 ### Vom Download bis zur ersten gemeinsamen Partie
 
-1. Beendet Medieval Dynasty. Vergleicht den SHA-256-Wert der **CC_NL-Medieval-Dynasty-Setup.exe** vor dem Öffnen mit der [Release-Seite](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.10). Die EXE hat keine Windows-Herausgebersignatur. Nur bei übereinstimmenden Werten das Setup starten und den Launcher für euer Windows-Konto installieren.
+1. Beendet Medieval Dynasty. Vergleicht den SHA-256-Wert der **CC_NL-Medieval-Dynasty-Setup.exe** vor dem Öffnen mit der [Release-Seite](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.11). Die EXE hat keine Windows-Herausgebersignatur. Nur bei übereinstimmenden Werten das Setup starten und den Launcher für euer Windows-Konto installieren.
 2. Öffnet **CC_NL - Medieval Dynasty** im Startmenü. Kontrolliert unter **Einstellungen** den Steam-Spielordner und lasst die Grafik auf **Spielstandard**.
 3. Klickt unter **Spielen** einmal auf **UE4SS laden**. Der Launcher lädt rund 40 MB direkt vom [UE4SS-Projekt](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental) und prüft das Archiv. Alternativ könnt ihr das [passende ZIP](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-1185-gdff435dd.zip) unverändert über **Einstellungen → ZIP wählen** einlesen.
 4. Wählt **Koop starten** und lasst den Launcher offen. Startet im Spiel **Neues Spiel → Der Oxbow → Koop** als Host. Schließt die Charaktererstellung des Hosts ab und wartet, bis der Host in der Welt steht.
@@ -51,7 +51,7 @@ Nach einem Treffer sieht jetzt auch der Gast den Namen und den Lebensbalken des 
 | Namen eingeben | Linker Stick wählt, **RB** schreibt, **LB** löscht, **A** bestätigt die ganze Eingabe und **B** bricht ab. Beim Speichern vor **A** den Namen prüfen. |
 | Gemeinsam pausieren | **Start** auf einem der Controller hält die Welt an. Wer die Pause öffnet, bedient sie. **B** geht zurück. Karte und Inventar lassen die Zeit weiterlaufen. |
 | Gast abmelden | Nach dem ersten gemeinsamen Speichern öffnet der Gast die Pause. **Gast abmelden** mit **A** wählen, loslassen und innerhalb von fünf Sekunden bestätigen. Anschließend kann der Host allein speichern. |
-| Friendly Fire | Wählt unter **Spielen** euer Profil. Vor dem Spielstart unter **Einstellungen → Koop-Optionen → Friendly Fire** umschalten und **Speichern** wählen. |
+| Friendly Fire | Standardmäßig an. Wählt unter **Spielen** euer Profil. Vor dem Spielstart unter **Einstellungen → Koop-Optionen → Friendly Fire** umschalten und **Speichern** wählen. |
 | Namen und Lebensbalken bei Treffern | Im Spiel unter **Einstellungen → Benutzeroberfläche → Gesundheitsbalken (Spieler)** ein- oder ausschalten. Auch bei deaktiviertem Schaden kann der Balken erscheinen. |
 | Dorfverwaltung | Beim Anlegen von Feldern oder Baustellen aktualisiert sich die offene Liste. Schließt das Buch oder wechselt den Hauptreiter, um die Verwaltung freizugeben. |
 | Laden und beenden | Vorher speichern und das Menü des Hosts verwenden. Wartet nach dem Beenden, bis der Launcher den temporären Loader entfernt hat. |
@@ -79,7 +79,7 @@ Bei anderen Profilnamen ändert sich der letzte Teil entsprechend. Bewahrt mehre
 - Für Sammelziele kann ein vollständiger Stapel bei einem Spieler nötig sein. Zwei Teilstapel werden nicht automatisch addiert. Der Gast muss seine Questmarkierung nach dem Beitritt eventuell erneut auswählen. Wer eine Belohnung erhält, hängt von der Aufgabe ab.
 - Die Zuordnung von Nachtsicht, Gift und Alkohol wurde mit gezielten Effektproben geprüft. Vollständige Spielverläufe mit allen Tränken und Kombinationen stehen noch aus. Friendly Fire wurde mit Faustschlägen in beiden Richtungen geprüft. Fernkampf und indirekter Schaden sind noch offen.
 - Bei unsichtbarer Bildschirmtastatur mit **B** abbrechen und das Feld erneut öffnen. Die Suchfarben können im dichten Wald Leistung kosten. Beide Funktionen sind in den Einstellungen abschaltbar.
-- Bei langen Questlisten können sich unten Aufgaben und Tastenhinweise überlagern. In einem früheren Test kam es beim erneuten Beitritt zum Absturz. Nach der Korrektur blieben die Wiederholungen stabil. Die genaue Ursache ist noch ungeklärt.
+- Das neue Layout wurde bei 1280 × 720 und 1920 × 1080 geprüft. Andere Seitenverhältnisse und längere Übersetzungen können abweichen. In einem früheren Test kam es beim erneuten Beitritt zum Absturz. Nach der Korrektur blieben die Wiederholungen stabil. Die genaue Ursache ist noch ungeklärt.
 - Die Installation wurde in einem isolierten Ordner mit eigenem Windows-Registrierungseintrag auf dem Entwicklungs-PC geprüft. Ein Test auf einem frisch eingerichteten PC steht aus.
 - Bei einer unbekannten Spiel-EXE stoppt der Launcher vor dem Start. Wartet auf ein kompatibles Update. Eine bereits vorhandene fremde `dwmapi.dll` wird nicht ersetzt.
 
@@ -88,16 +88,16 @@ Bei anderen Profilnamen ändert sich der letzte Teil entsprechend. Bewahrt mehre
 <a id="english"></a>
 ## English quick start
 
-**Updating from 0.1.9, 0.1.8 or 0.1.7?** Keep your existing installation. Choose **Updates → Check for updates → Install update → Restart launcher**. If the launcher is in German, use **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**.
+**Already using a public alpha?** Keep your existing installation. Choose **Updates → Check for updates → Install update → Restart launcher**. If the launcher is in German, use **Updates → Nach Updates suchen → Update installieren → Launcher neu starten**.
 
-**New in 0.1.10**
+**New in 0.1.11**
 
-The guest can now see the other player’s name and health bar after landing a hit. Each screen tracks its own target. **Friendly Fire** has moved from the pause menu to the launcher. It defaults to on. Profiles that already had it turned off keep that choice.
+Long quest lists now sit beside the control prompts. Short lists stay in place. The layout adjusts automatically for each player. Both of you can track the Oxbow tutorial quest and see your own item counts.
 
 **First installation**
 
 1. You need Windows 10 or 11 x64, the Steam version of Medieval Dynasty **2.7.0.5** (build **26431490**) and the [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). Setup can open the Microsoft download for you. Close the game.
-2. Download just the [Windows installer](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.10/CC_NL-Medieval-Dynasty-Setup.exe). Compare its SHA-256 with the [release page](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.10) before running it. Stop if the values differ. Setup and the launcher have no Windows publisher signature. The separate update manifest is signed.
+2. Download just the [Windows installer](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/download/alpha-v0.1.11/CC_NL-Medieval-Dynasty-Setup.exe). Compare its SHA-256 with the [release page](https://github.com/dantezukazero/CC_NL-Medieval-Dynasty/releases/tag/alpha-v0.1.11) before running it. Stop if the values differ. Setup and the launcher have no Windows publisher signature. The separate update manifest is signed.
 3. Open **CC_NL - Medieval Dynasty** from the Start menu. Check the Steam game folder under **Settings** and keep **Game default** for graphics. Under **Controls**, hold a button on each XInput controller to check its slot.
 4. Go to **Play → Download UE4SS**. The launcher fetches the required archive (about 40 MB) from [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/experimental) and verifies it. You can also import the [matching ZIP](https://github.com/UE4SS-RE/RE-UE4SS/releases/download/experimental/zDEV-UE4SS_v3.0.1-1185-gdff435dd.zip) via **Settings → Choose ZIP**. Public downloads work without a GitHub account.
 5. Click **Start co-op**. Leave the launcher open. Host a new **Oxbow** co-op world, finish character creation and enter the world. Open the host’s pause menu with **Start** or **Esc**, then choose **Lokaler Koop** to create the guest on the bottom screen. This in-game button still has its German label.
@@ -114,7 +114,7 @@ The launcher, setup and uninstaller use German on German-language Windows system
 | Enter a name | With the default layout, **Y** opens name entry. Use the left stick to select a character, **RB** to type, **LB** to delete, **A** to confirm and **B** to cancel. |
 | Pause | **Start** pauses the world for both players. Whoever opened the menu controls it. **B** goes back. Opening the map or inventory lets time pass. |
 | Leave as guest | After saving together, the guest can pause and choose **Gast abmelden**. Press **A**, release it and confirm within five seconds. The host can then save alone. |
-| Friendly Fire | Select your profile on **Play**. Before launching the game, go to **Settings → Co-op options → Friendly Fire**, change the switch and select **Save**. |
+| Friendly Fire | On by default. Select your profile on **Play**. Before launching the game, go to **Settings → Co-op options → Friendly Fire**, change the switch and select **Save**. |
 | Names and health bars | In the game’s interface settings, toggle the health bars for players. A hit can show a bar even when damage is disabled. |
 | Village management | Open lists update when your partner creates a field or places a building site. Close the book or switch to another main tab to pass control. |
 | Load or exit | Save first and use the host’s menu. Wait for the launcher to remove the temporary loader and for Steam to show **Play**. |
@@ -138,7 +138,7 @@ The default profile for a setup installation is below. Other profile names chang
 - This alpha supports two local players in horizontal split screen in **Oxbow**. The Valley, additional online players, other builds and combinations with other mods are unsupported. If the game updates, wait for a compatible build.
 - Demolition, relocation, orchards and animal sales still need testing with the other player's list open. Switch tabs and return to check the list again.
 - Some collection quests may require a full stack on one character. Separate stacks are not automatically combined. The guest may need to select a quest marker again after joining. Rewards depend on the quest.
-- Long quest lists may overlap the bottom button hints. If the on-screen keyboard stays hidden, cancel with **B** and reopen the field. Separate inspector highlights can affect performance in dense forests. You can turn off both features in **Settings**.
+- The new layout was tested at 1280 × 720 and 1920 × 1080. Other aspect ratios and longer translations may look different. If the on-screen keyboard stays hidden, cancel with **B** and reopen the field. Separate inspector highlights can affect performance in dense forests. You can turn off both features in **Settings**.
 - Night vision, poison and alcohol were checked in targeted tests. Friendly Fire was tested with punches in both directions. Ranged and indirect damage still need testing. A past crash on rejoining did not recur in follow-up tests. Its exact cause remains unclear.
 - Installer tests ran in isolated folders on the development PC. A fresh Windows installation is still untested.
 
